@@ -1,0 +1,12 @@
+{
+  "name": "watchstore",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Separated WatchStore project with React client and Node MongoDB server.",
+  "scripts": {
+    "dev": "node -e \"console.log('Run server and client separately. Terminal 1: npm run server | Terminal 2: npm run client')\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install-all": "cd server && npm install && cd ../client && npm install"
+  }
+}
